@@ -60,7 +60,7 @@ $active = 'suporte';
 
         <h2 id="contato">Contato</h2>
         <p>Para ajuda presencial, use o Discord ou o e-mail abaixo. Ao escrever, informe seu nick, a edição do Minecraft e uma descrição do problema.</p>
-        <p><a href="SEU_LINK_DO_DISCORD">Discord</a> &middot;
+        <p><a href="https://discord.gg/4fkjS7FFP8">Discord</a> &middot;
         <a href="mailto:SEU_EMAIL@EXEMPLO.COM">Contato</a></p>
 
         <p><a href="wiki.php">Ver a Wiki</a> &middot; <a href="../index.php">Voltar à página inicial</a></p>
