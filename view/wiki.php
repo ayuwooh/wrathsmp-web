@@ -99,11 +99,11 @@ $active = 'wiki';
 <p class="section-lead">Quatro sistemas andam juntos (jornada, raça, habilidades e Codex), e cada um tem seu próprio contador. A ordem abaixo segue o caminho que você encontra ao começar a jogar.</p>
 <h3 id="jornada-de-niveis-1-60">Jornada de níveis: 1 → 60</h3>
 <p>Ao abrir o jogo, você vê a barra verde de experiência acima dos itens. Esse é o nível do Minecraft, usado para encantamentos. O <strong>Nível de Jornada</strong> é outro contador, separado. Ele mostra o quanto você já participou do WrathSMP e vai do <strong>nível 1 ao 60</strong>. Subir um não mexe no outro.</p>
-<p><strong>Por que a jornada existe?</strong> Para a diversão durar mais do que o primeiro dia. Algumas metas só liberam lugares novos, como o <strong>Nether (nível 15)</strong> e o <strong>End (nível 30)</strong>. No futuro, outras dimensões podem entrar nessa lista. Assim, os itens poderosos são conquistados aos poucos, em vez de entregues logo de cara.</p>
+<p><strong>Por que a jornada existe?</strong> Para a diversão durar mais do que o primeiro dia. Algumas metas só liberam lugares novos, como o <strong>Nether (nível 10)</strong> e o <strong>End (nível 20)</strong>. No futuro, outras dimensões podem entrar nessa lista. Assim, os itens poderosos são conquistados aos poucos, em vez de entregues logo de cara.</p>
 <p><strong>Como ganhar XP de jornada:</strong> praticamente tudo o que você fizer no servidor conta:</p>
 <ul><li><strong>Tempo de jogo</strong>: XP a cada 5 minutos;</li><li><strong>Caçada</strong>: quanto mais forte o mob, maior a recompensa;</li><li><strong>Coleta</strong>: minerar, cortar árvores, colher plantações, pescar e até colocar blocos;</li><li><strong>Avanços e descobertas do Codex</strong>: cada um rende XP de jornada.</li></ul>
 <blockquote><p>💡 <strong>Não confunda os contadores:</strong> a barra verde do Minecraft, os níveis de habilidade (até 100) e a jornada (até 60) são três barras diferentes. O que você ganha no Codex e nos avanços vai para a <strong>jornada</strong>.</p></blockquote>
-<p><strong>O que você ganha subindo de nível:</strong></p>
+<p><strong>O que você ganha subindo de nível</strong> (XP vanilla em pontos, além de recursos úteis para encantar, trocar ou manter seu território):</p>
 <table>
 <thead><tr>
 <th scope="col">Nível</th>
@@ -112,51 +112,51 @@ $active = 'wiki';
 <tbody>
 <tr>
 <th scope="row">5</th>
-<td>2× Maçã Dourada</td>
+<td>4× Diamante + 5× Lingote de Ferro + 50 XP (materiais para a primeira <strong>Célula de Energia</strong>)</td>
 </tr>
 <tr>
 <th scope="row">10</th>
-<td>3× Maçã Dourada + 1× Diamante</td>
+<td>150 XP + 8× Esmeralda + 2× Livro + acesso ao <strong>Nether</strong></td>
 </tr>
 <tr>
 <th scope="row">15</th>
-<td>8× Esmeralda + acesso ao <strong>Nether</strong></td>
+<td>250 XP + 12× Esmeralda + 4× Obsidiana</td>
 </tr>
 <tr>
 <th scope="row">20</th>
-<td>3× Diamante + 16× Salmão Assado</td>
+<td>400 XP + 1× Bloco de Esmeralda + acesso ao <strong>End</strong></td>
 </tr>
 <tr>
 <th scope="row">25</th>
-<td>Regeneração I (90s) + Velocidade II (2 min)</td>
+<td>750 XP + 1× Bloco de Esmeralda + 16× Esmeralda</td>
 </tr>
 <tr>
 <th scope="row">30</th>
-<td>4× Diamante + 12× Garrafas de XP + acesso ao <strong>End</strong></td>
+<td>1000 XP + 2× Blocos de Esmeralda + 2× Diamante</td>
 </tr>
 <tr>
 <th scope="row">35</th>
-<td>6× Maçã Dourada + Força II (2 min)</td>
+<td>1400 XP + 2× Blocos de Esmeralda + 1× Bloco de Diamante</td>
 </tr>
 <tr>
 <th scope="row">40</th>
-<td>6× Diamante + 24× Garrafas de XP</td>
+<td>2000 XP + 3× Blocos de Esmeralda + 1× Bloco de Diamante</td>
 </tr>
 <tr>
 <th scope="row">45</th>
-<td>8× Maçã Dourada + 16× Lapis-lazúli</td>
+<td>2800 XP + 4× Blocos de Esmeralda + 1× Bloco de Diamante</td>
 </tr>
 <tr>
 <th scope="row">50</th>
-<td>6× Diamante + <strong>Totem da Imortalidade</strong></td>
+<td>4000 XP + 5× Blocos de Esmeralda + 2× Blocos de Diamante + título de Veterano</td>
 </tr>
 <tr>
 <th scope="row">55</th>
-<td>8× Diamante + 2× Carapaça de Shulker</td>
+<td>5500 XP + 6× Blocos de Esmeralda + 2× Blocos de Diamante + 1× Casca de Shulker</td>
 </tr>
 <tr>
 <th scope="row">60</th>
-<td>10× Diamante + 8× Maçã Dourada + 4× Sucata de Netherite, nível máximo, com celebração global 🎉</td>
+<td>8000 XP + 8× Blocos de Esmeralda + 3× Blocos de Diamante + 1× Sucata de Netherita + 1× Totem da Imortalidade, nível máximo, com celebração global 🎉</td>
 </tr>
 </tbody></table>
 <ul><li><strong>Em todos os níveis:</strong> sua vida e sua fome voltam ao máximo e um aviso aparece na tela. É como parar para descansar no meio da aventura.</li></ul>
@@ -507,18 +507,22 @@ $active = 'wiki';
 <tbody>
 <tr>
 <th scope="row">🌋 Nether</th>
-<td>Nível 15</td>
+<td>Nível 10</td>
 </tr>
 <tr>
 <th scope="row">🔮 End</th>
-<td>Nível 30: explore as Cidades do End e seus cofres</td>
+<td>Nível 20: explore as Cidades do End e seus cofres</td>
 </tr>
 </tbody></table>
 <p>O portal avisa o nível necessário. O End também usa o desafio de exploração dos Olhos especiais.</p>
 <h3 id="mapa-e-conexao">Mapa e conexão</h3>
 <ul><li><strong>Mapa 3D no navegador:</strong> <code>http://&lt;ip-do-servidor&gt;:8100</code>.</li><li><strong>Terreno distante:</strong> clientes compatíveis podem visualizar terreno além da distância normal; o alcance configurado chega a 512 chunks no Overworld e no End e 64 no Nether.</li></ul>
 <h3 id="tesouros-e-recompensas-do-mundo">Tesouros e recompensas do mundo</h3>
-<ul><li><strong>Baús de tesouro</strong> aparecem para jogadores ativos a cada <strong>20–40 minutos</strong>, a 16–40 blocos de distância. Cada jogador pode ter <strong>1 por vez</strong>; o baú desaparece após <strong>10 minutos</strong>.</li><li>O baú fica reservado para você por <strong>30 segundos</strong>. Depois, qualquer pessoa pode abri-lo. Abrir e fechar o baú consome a recompensa, então confira o conteúdo antes de sair.</li><li>Há <strong>quatro raridades</strong>: comum, rara, lendária e mítica. A chance de um baú ser um mimic depende da raridade e é maior nos míticos. Derrotá-lo pode render o dobro do saque e <strong>50 XP</strong>; alguns são amistosos, enquanto outros lutam ou tentam fugir. Parte das recompensas é liberada durante o combate.</li><li><strong>Recompensas de pesca:</strong> ao pescar, há chance de receber um baú-recompensa animado com itens e outras surpresas.</li><li><strong>Cofres das Cidades do End</strong> garantem elytra para mais de um jogador.</li></ul>
+<ul><li><strong>Baús de tesouro</strong> aparecem para jogadores ativos a cada <strong>40–80 minutos</strong>, a 24–56 blocos de distância. Cada jogador pode ter <strong>1 por vez</strong>; o baú desaparece após <strong>5 minutos</strong> (sem som ou partículas ao aparecer, mas com letreiro ao chegar perto).</li>
+<li>O baú fica reservado para você por <strong>30 segundos</strong>. Depois, qualquer pessoa pode abri-lo. Abrir e fechar o baú consome a recompensa, então confira o conteúdo antes de sair.</li>
+<li>Há <strong>quatro raridades</strong>: comum (82%), rara (15%), lendária (2,5%) e mítica (0,5%). A chance de um baú ser um mimic depende da raridade e é maior nos míticos. Derrotá-lo rende <strong>50 XP</strong>; alguns são amistosos, enquanto outros lutam ou tentam fugir. Mímicos não dão saque extra. Itens mais fortes (como netherite) ficam concentrados nos baús míticos.</li>
+<li><strong>Recompensas de pesca:</strong> ao pescar, há <strong>10% de chance</strong> de receber um baú-recompensa (comum 70%, raro 22%, épico 7%, lendário 1%). A pesca dá XP vanilla para encantar, não XP de Jornada.</li>
+<li><strong>Cofres das Cidades do End</strong> garantem elytra para mais de um jogador.</li></ul>
 <hr>
 <h2 id="qualidade-de-vida">✨ Qualidade de vida</h2>
 <p class="section-lead">Ajustes de conveniência que reduzem tarefas repetitivas sem mudar as regras centrais de sobrevivência e progressão.</p>
